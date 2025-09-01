@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/adi-ty-wp-mcp-badge.png)](https://mseep.ai/app/adi-ty-wp-mcp)
+
 # WordPress MCP Server
 
 [![npm version](https://badge.fury.io/js/@adi.lib%2Fwp-mcp.svg)](https://badge.fury.io/js/@adi.lib%2Fwp-mcp)
